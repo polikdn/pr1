@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+    <title>Document</title>
+
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light text-decoration-underline">
+    <div class="container">
+        <a class="navbar-brand fw-bold fs-2" href="#">
+    <div class="dropdown">
+  <a class="btn dropdown-toggle fs-2" href="#" role="button" id="dropdownMenuLink" data-bs-toggle="dropdown" aria-expanded="false">
+    Lifestyle
+  </a>
+
+    <ul class="dropdown-menu " aria-labelledby="dropdownMenuLink">
+        <li><a class="dropdown-item" href="#">CATALOGUE</a></li>
+        <li><a class="dropdown-item" href="#">FASHION</a></li>
+        <li><a class="dropdown-item fs-2" href="#">FAVOURITE</a></li>
+    </ul>
+</div>
+        </a>
+    <ul class="navbar-nav ms-auto flex-row gap-3">
+    <li class="nav-item">
+        <a class="nav-link fs-2 text-dark fw-semibold" href="#">Messages</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link fs-2 text-dark fw-semibold" href="#">Good job</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link fs-2 text-dark fw-semibold" href="#">Shops</a>
+    </li>
+    <li>
+        <form class="container-fluid justify-content-start">
+        <button class="btn btn-outline-success margin-botton-2 fs-2 bg-dark text-light fw-medium" type="button">Sign up</button>
+        </form>
+    </li>
+    </li>
+    </ul>
+    </div>
+</nav>
+ <div class="container mt-5">
+        
+        <!-- НАВИГАЦИЯ С ТАБАМИ -->
+        <ul class="nav mb-4 justify-content-center" role="tablist">
+            
+            <!-- ТАБ 1: FASHION -->
+            <li class="nav-item me-3" role="presentation">
+                <button class="btn btn-warning px-4 py-2 active" 
+                        id="fashion-tab" 
+                        data-bs-toggle="tab" 
+                        data-bs-target="#fashion" 
+                        type="button" 
+                        role="tab" 
+                        aria-controls="fashion" 
+                        aria-selected="true">
+                    fashion
+                </button>
+            </li>
+            
+            <!-- ТАБ 2: STYLE -->
+            <li class="nav-item me-3" role="presentation">
+                <button class="btn btn-outline-warning px-4 py-2" 
+                        id="style-tab" 
+                        data-bs-toggle="tab" 
+                        data-bs-target="#style" 
+                        type="button" 
+                        role="tab" 
+                        aria-controls="style" 
+                        aria-selected="false">
+                    style
+                </button>
+            </li>
+            
+            <!-- ТАБ 3: LIFE -->
+            <li class="nav-item" role="presentation">
+                <button class="btn btn-outline-warning px-4 py-2" 
+                        id="life-tab" 
+                        data-bs-toggle="tab" 
+                        data-bs-target="#life" 
+                        type="button" 
+                        role="tab" 
+                        aria-controls="life" 
+                        aria-selected="false">
+                    life
+                </button>
+            </li>
+        </ul>
+
+        <!-- КОНТЕНТ ТАБОВ -->
+        <div class="tab-content">
+            
+            <!-- КОНТЕНТ ТАБА 1: FASHION -->
+            <div class="tab-pane fade show active" 
+                 id="fashion" 
+                 role="tabpanel" 
+                 aria-labelledby="fashion-tab">
+                 <div class="bg-warning bg-opacity-10 p-5 rounded text-center">
+                 <img src="pin11.png">
+                 </div>
+                <div class="bg-warning bg-opacity-10 p-5 rounded text-center">
+                    
+                </div>
+            </div>
+
+            <!-- КОНТЕНТ ТАБА 2: STYLE -->
+            <div class="tab-pane fade" 
+                 id="style" 
+                 role="tabpanel" 
+                 aria-labelledby="style-tab">
+                 
+                <div class="bg-warning bg-opacity-10 p-5 rounded text-center">
+                    <img src="pin11.png">
+                </div>
+            </div>
+
+            <!-- КОНТЕНТ ТАБА 3: LIFE -->
+            <div class="tab-pane fade" 
+                 id="life" 
+                 role="tabpanel" 
+                 aria-labelledby="life-tab">
+                 
+                <div class="bg-warning bg-opacity-10 p-5 rounded text-center">
+                    <h1 class="fw-bold mb-4 display-4">
+                    <img src="pin11.png">
+                </div>
+            </div>
+        </div>
+    </div>
+    <a href="$"><img src="pin22.png" class="container-fluid"></a>
+    <h1 class="text-center mt-5">NEW ARRIVALS</h1>
+    <div class="container my-5">
+        <!-- Заголовок -->
+        <div class="row mb-4">
+            <div class="col text-center">
+                <a href="#" class="text-dark  fs-3 ">Explore Now!</a>
+            </div>
+        </div>
+
+        <!-- Слайдер -->
+        <div id="productSlider" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <!-- Слайд 1 -->
+                <div class="carousel-item active">
+                    <div class="row g-4">
+                        <!-- Карточка 1 -->
+                        <div class="col-md-3 col-6">
+                            <div class="card border-0">
+                                <div class="card-body p-0">
+                                    <div class="bg-light rounded mb-3" style="height: 200px;"><img src="pin11.png" class="img-fluid"></div>
+                                    <h6 class="card-title fw-normal">Product Title 1</h6>
+                                    <p class="card-text text-muted mb-1">Category</p>
+                                    <p class="card-text fw-bold">$29.99</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Карточка 2 -->
+                        <div class="col-md-3 col-6">
+                            <div class="card border-0">
+                                <div class="card-body p-0">
+                                    <div class="bg-light rounded mb-3" style="height: 200px;"><img src="pin11.png" class="img-fluid"></div>
+                                    <h6 class="card-title fw-normal">Product Title 2</h6>
+                                    <p class="card-text text-muted mb-1">Category</p>
+                                    <p class="card-text fw-bold">$39.99</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Карточка 3 -->
+                        <div class="col-md-3 col-6">
+                            <div class="card border-0">
+                                <div class="card-body p-0">
+                                    <div class="bg-light rounded mb-3" style="height: 200px;"><img src="pin11.png" class="img-fluid"></div>
+                                    <h6 class="card-title fw-normal">Product Title 3</h6>
+                                    <p class="card-text text-muted mb-1">Category</p>
+                                    <p class="card-text fw-bold">$24.99</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Карточка 4 -->
+                        <div class="col-md-3 col-6">
+                            <div class="card border-0">
+                                <div class="card-body p-0">
+                                    <div class="bg-light rounded mb-3" style="height: 200px;"><img src="pin11.png" class="img-fluid"></div>
+                                    <h6 class="card-title fw-normal">Product Title 4</h6>
+                                    <p class="card-text text-muted mb-1">Category</p>
+                                    <p class="card-text fw-bold">$34.99</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Слайд 2 -->
+                <div class="carousel-item">
+                    <div class="row g-4">
+                        <!-- Карточка 5 -->
+                        <div class="col-md-3 col-6">
+                            <div class="card border-0">
+                                <div class="card-body p-0">
+                                    <div class="bg-light rounded mb-3" style="height: 200px;"><img src="pin11.png" class="img-fluid"></div>
+                                    <h6 class="card-title fw-normal">Product Title 5</h6>
+                                    <p class="card-text text-muted mb-1">Category</p>
+                                    <p class="card-text fw-bold">$27.99</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Карточка 6 -->
+                        <div class="col-md-3 col-6">
+                            <div class="card border-0">
+                                <div class="card-body p-0">
+                                    <div class="bg-light rounded mb-3" style="height: 200px;"><img src="pin11.png" class="img-fluid"></div>
+                                    <h6 class="card-title fw-normal">Product Title 6</h6>
+                                    <p class="card-text text-muted mb-1">Category</p>
+                                    <p class="card-text fw-bold">$31.99</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Карточка 7 -->
+                        <div class="col-md-3 col-6">
+                            <div class="card border-0">
+                                <div class="card-body p-0">
+                                    <div class="bg-light rounded mb-3" style="height: 200px;"><img src="pin11.png" class="img-fluid"></div>
+                                    <h6 class="card-title fw-normal">Product Title 7</h6>
+                                    <p class="card-text text-muted mb-1">Category</p>
+                                    <p class="card-text fw-bold">$29.99</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Карточка 8 -->
+                        <div class="col-md-3 col-6">
+                            <div class="card border-0">
+                                <div class="card-body p-0">
+                                    <div class="bg-light rounded mb-3" style="height: 200px;"><img src="pin11.png" class="img-fluid"></div>
+                                    <h6 class="card-title fw-normal">Product Title 8</h6>
+                                    <p class="card-text text-muted mb-1">Category</p>
+                                    <p class="card-text fw-bold">$36.99</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Кнопки навигации -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#productSlider" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon bg-dark rounded-circle" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#productSlider" data-bs-slide="next">
+                <span class="carousel-control-next-icon bg-dark rounded-circle" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </div>
+       <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="text-center mb-5">
+                    <h1 class="display-5 fw-bold text-primary">New fashion store</h1>
+                    <p class="lead text-muted">Cool Store</p>
+                </div>
+
+                <!-- Контейнер с изображением и кнопкой -->
+                <div class="position-relative mb-4">
+                    <img src="pin44.png" 
+                         alt="Горный пейзаж" 
+                         class="img-fluid rounded shadow">
+                    
+                    <!-- Кнопка на изображении справа -->
+                    <button type="button" 
+                            class="btn btn-primary position-absolute top-0 end-0 m-3 shadow" 
+                            data-bs-toggle="modal" 
+                            data-bs-target="#exampleModal">
+                        <i class="bi bi-info-circle me-2"></i>LET"S GO!
+                    </button>
+                </div>
+
+                <div class="row mt-4">
+                    <div class="col-md-6">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body">
+                                <h5 class="card-title">Design</h5>
+                                <p class="card-text">This boutique offers a curated selection of designer clothing and accessories.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body">
+                                <h5 class="card-title">Styling</h5>
+                                <p class="card-text">The store is renowned for its exclusive collections and personalized shopping experience.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Модальное окно -->
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title" id="exampleModalLabel">Информация об изображении</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <img src="pin55.png" 
+                                 alt="Горный пейзаж" 
+                                 class="img-fluid rounded">
+                        </div>
+                        <div class="col-md-6">
+                            <h4></h4>
+                            <p>he new fashion store has a great variety of trendy clothes and shoes. I found a beautiful dress there for a reasonable price. The staff was very helpful and gave me good style advice.</p>
+                            <div class="mt-3">
+                                <h6>he new fashion store has a great variety of trendy clothes and shoes. I found a beautiful dress there for a reasonable price. The staff was very helpful and gave me good style advice.</h6>
+                                <ul class="list-unstyled">
+                                    <li><code></code> - </li>
+                                    <li><code></code> - </li>
+                                    <li><code></code> - </li>
+                                    <li><code></code></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">CLOSE</button>
+                    <button type="button" class="btn btn-primary">OPEN</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-6">
+                <!-- Форма с желтой рамкой -->
+                <div class="border border-warning border-3 rounded-3 bg-white shadow">
+                    <!-- Заголовок формы -->
+                    <div class="bg-warning bg-opacity-10 p-4 border-bottom border-warning">
+                        <h2 class="text-center text-dark mb-0">
+                            <i class="bi bi-person-badge me-2"></i>Registration
+                        </h2>
+                    </div>
+                    
+                    <!-- Тело формы -->
+                    <div class="p-4">
+                        <form id="registrationForm" class="needs-validation" novalidate>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="firstName" class="form-label">First Name</label>
+                                    <input type="text" class="form-control border-warning" id="firstName" required>
+                                    <div class="invalid-feedback">
+                                        Please enter your first name.
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6 mb-3">
+                                    <label for="lastName" class="form-label">Last Name</label>
+                                    <input type="text" class="form-control border-warning" id="lastName" required>
+                                    <div class="invalid-feedback">
+                                        Please enter your last name.
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email Address</label>
+                                <input type="email" class="form-control border-warning" id="email" required>
+                                <div class="invalid-feedback">
+                                    Please enter a valid email address.
+                                </div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="password" class="form-label">Password</label>
+                                <div class="input-group">
+                                    <input type="password" class="form-control border-warning" id="password" required minlength="6">
+                                    <button class="btn btn-outline-warning" type="button" id="togglePassword">
+                                        <i class="bi bi-eye"></i>
+                                    </button>
+                                </div>
+                                <div class="invalid-feedback">
+                                    Password must contain at least 6 characters.
+                                </div>
+                                <div class="form-text">
+                                    Password must contain at least 6 characters.
+                                </div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="phone" class="form-label">Phone</label>
+                                <input type="tel" class="form-control border-warning" id="phone" pattern="[0-9]{10,11}">
+                                <div class="invalid-feedback">
+                                    Please enter a valid phone number (10-11 digits).
+                                </div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="city" class="form-label">City</label>
+                                <select class="form-select border-warning" id="city" required>
+                                    <option value="" selected disabled>Select City</option>
+                                    <option value="moscow">New-York</option>
+                                    <option value="spb">California</option>
+                                    <option value="kazan">Mexico</option>
+                                    <option value="ekb">San Francisko</option>
+                                    <option value="other">...</option>
+                                </select>
+                                <div class="invalid-feedback">
+                                    Please select a city.
+                                </div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <div class="form-check">
+                                    <input class="form-check-input border-warning" type="checkbox" id="agreeTerms" required>
+                                    <label class="form-check-label" for="agreeTerms">
+                                        I agree to the Terms of Use
+                                    </label>
+                                    <div class="invalid-feedback">
+                                        You must agree to the terms before submitting.
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <div class="form-check">
+                                    <input class="form-check-input border-warning" type="checkbox" id="newsletter">
+                                    <label class="form-check-label" for="newsletter">
+                                        Subscribe to newsletter
+                                    </label>
+                                </div>
+                            </div>
+                            
+                            <!-- Желтая кнопка отправки -->
+                            <div class="d-grid">
+                                <button type="submit" class="btn btn-warning btn-lg text-dark fw-bold">
+                                    <i class="bi bi-send me-2"></i>Register
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                    
+                    <!-- Футер формы -->
+                    <div class="bg-warning bg-opacity-10 p-3 border-top border-warning text-center">
+                        <p class="mb-0 text-dark">Already have an account? <a href="#" class="text-warning text-decoration-none fw-bold">Login here</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container py-4">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                
+                <!-- Аккордеон -->
+                <div class="accordion" id="mainAccordion">
+                    
+                    <!-- Company Section -->
+                    <div class="accordion-item bg-transparent border-warning mb-3">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button bg-warning text-dark fs-5 fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#companyContent">
+                                + Company
+                            </button>
+                        </h2>
+                        <div id="companyContent" class="accordion-collapse collapse show" data-bs-parent="#mainAccordion">
+                            <div class="accordion-body bg-dark text-light border-warning border-top-0">
+                                <p class="mb-0">Company information and details about the organization.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Legal Section -->
+                    <div class="accordion-item bg-transparent border-warning mb-3">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button bg-warning text-dark fs-5 fw-bold collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#legalContent">
+                                + Legal
+                            </button>
+                        </h2>
+                        <div id="legalContent" class="accordion-collapse collapse" data-bs-parent="#mainAccordion">
+                            <div class="accordion-body bg-dark text-light border-warning border-top-0">
+                                <p class="mb-0">Legal information and compliance details.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Quick Link Section -->
+                    <div class="accordion-item bg-transparent border-warning mb-3">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button bg-warning text-dark fs-5 fw-bold collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#quickLinkContent">
+                                + Quick Link
+                            </button>
+                        </h2>
+                        <div id="quickLinkContent" class="accordion-collapse collapse" data-bs-parent="#mainAccordion">
+                            <div class="accordion-body bg-dark text-light border-warning border-top-0">
+                                <p class="mb-0">Quick links to important pages and resources.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+
+                <!-- Информационный блок -->
+                <div class="bg-dark text-light p-4 mt-4 border border-warning rounded">
+                    <div class="row align-items-center">
+                        <div class="col-md-9">
+                            <h3 class="text-warning mb-2">FASHION</h3>
+                            <p class="text-warning mb-0 fw-bold">
+                                LLC "Children's Clothing Network 'PAVLIN'" supports sponsors
+                            </p>
+                        </div>
+                        <div class="col-md-3 text-center">
+                            <div class="bg-warning text-dark p-3 rounded">
+                                <i class="bi bi-star-fill fs-2"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    
+    <!-- Контейнер для уведомлений -->
+    <div class="toast-container position-fixed top-0 end-0 p-3"></div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz" crossorigin="anonymous"></script>
+    
+    
+
+</body>
+</html>
